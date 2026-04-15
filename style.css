@@ -1,0 +1,129 @@
+:root {
+    --verde-cemento: #9DB2A2;
+    --verde-oscuro: #5E7161;
+    --blanco-roto: #F9F9F7;
+    --texto: #4A4A4A;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--verde-cemento);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--texto);
+}
+
+.container {
+    background-color: var(--blanco-roto);
+    max-width: 500px;
+    width: 90%;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 2px solid var(--verde-oscuro);
+}
+
+h1 {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--verde-oscuro);
+}
+
+.name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    margin: 10px 0;
+    color: var(--verde-oscuro);
+}
+
+.intro {
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    border-top: 1px solid var(--verde-cemento);
+    border-bottom: 1px solid var(--verde-cemento);
+    padding: 20px 0;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.time-box {
+    background: var(--verde-cemento);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 60px;
+}
+
+.time-box span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: block;
+}
+
+.time-box p {
+    font-size: 0.7rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.btn, .btn-confirm {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--verde-oscuro);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.btn-confirm {
+    margin-top: 20px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.btn:hover, .btn-confirm:hover {
+    background-color: var(--verde-cemento);
+    color: var(--verde-oscuro);
+}
+
+.success-message {
+    background-color: var(--verde-oscuro);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    animation: fadeIn 0.8s ease-in-out;
+    border: 2px dashed var(--verde-cemento);
+}
+
+.success-message p:first-child {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
